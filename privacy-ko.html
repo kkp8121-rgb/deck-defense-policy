@@ -13,42 +13,86 @@ h1{font-size:1.5rem;margin:8px 0 4px}h2{font-size:1.1rem;margin:26px 0 6px;color
 .mute{color:var(--mute);font-size:.9rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
 nav{font-size:.92rem;margin-bottom:10px}a{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:#eef3ff}
 </style>
 </head>
 <body>
 <main>
-<nav><a href="index.html">홈</a> · <a href="privacy-en.html" lang="en">English</a></nav>
+<nav><a href="index.html">홈</a> · <a href="account-deletion-ko.html">계정 삭제 안내</a> · <a href="privacy-en.html" lang="en">English</a></nav>
 <h1>개인정보 처리방침</h1>
-<p class="mute">성벽 마법사 디펜스 (패키지: com.lunamethod.deckdefense) · 시행일: 2026-12-07</p>
+<p class="mute">성벽 마법사 디펜스 (패키지: com.lunamethod.deckdefense) · 운영자: 프롬프트런 (PROMPT RUN) · 적용 버전: v0.5.0 이상 · 시행일: 2026-12-08</p>
 
 <div class="card">
 <strong>한눈에 보기</strong>
 <ul>
-<li><strong>수집하는 개인정보:</strong> 없습니다. 본 앱은 오프라인 싱글플레이 테스트 버전으로, 별도 로그인·회원가입·외부 서버 전송·광고 SDK·분석 SDK가 포함되어 있지 않습니다.</li>
-<li><strong>기기 내 저장:</strong> 게임 설정 및 테스트 진행 상태만 이용자의 기기 내부에 저장되며 외부로 전송되지 않습니다.</li>
-<li><strong>삭제 방법:</strong> 앱을 삭제하거나 기기의 앱 데이터를 지우면 기기 내 저장 데이터가 즉시 삭제됩니다.</li>
-<li><strong>문의:</strong> <a href="mailto:zxzxcv7400@gmail.com">zxzxcv7400@gmail.com</a></li>
+<li><strong>로그인:</strong> 게임 기록과 구매 상품을 보관하기 위해 Android 버전은 Google 계정으로 로그인합니다(Android Credential Manager). Google 계정 고유 번호(sub)는 그대로 보관하지 않고 SHA-256 으로 바꾼 식별자만 씁니다. 이메일 주소는 받지도 저장하지도 않습니다.</li>
+<li><strong>수집 항목:</strong> 계정 식별자(해시)·표시 이름, 광고 ID, 결제 확인 정보, 앱 사용 이벤트. 이름·전화번호·위치·연락처는 수집하지 않습니다.</li>
+<li><strong>이용하는 외부 서비스(SDK):</strong> Google 로그인(Credential Manager), Google AdMob 보상형 광고(Next-Gen SDK 1.4.0 + UMP 4.0.0), Google Play 결제(Billing 9.1.0), Firebase Analytics(23.0.0).</li>
+<li><strong>삭제:</strong> 앱의 <strong>설정 → 계정 삭제</strong> 또는 <a href="account-deletion-ko.html">계정 삭제 안내</a>의 이메일 요청. 7일 유예 뒤 개인 식별자를 영구 파기합니다. 결제·재화 지급 기록은 법에 따라 5년 보관합니다.</li>
+<li><strong>문의:</strong> <a href="mailto:promptrun.studio@gmail.com">promptrun.studio@gmail.com</a></li>
 </ul>
 </div>
 
 <h2>1. 적용 범위</h2>
-<p>개발자 BHS_123(이하 「개발자」)은 Google Play를 통해 패키지 <code>com.lunamethod.deckdefense</code>로 제공하는 모바일 게임 「성벽 마법사 디펜스」(이하 「앱」)와 관련하여 이용자의 개인정보를 보호하기 위해 본 방침을 수립·공개합니다.</p>
+<p>프롬프트런 (PROMPT RUN)(이하 「운영자」)은 Google Play 를 통해 패키지 <code>com.lunamethod.deckdefense</code> 로 제공하는 모바일 게임 「성벽 마법사 디펜스」(이하 「앱」)와 관련하여 이용자의 개인정보를 보호하기 위해 본 방침을 수립·공개합니다. 본 방침은 v0.5.0 이상 버전에 적용됩니다.</p>
 
-<h2>2. 개인정보의 수집 및 제3자 제공</h2>
-<p>앱은 이용자의 이름, 이메일, 기기 식별자, 위치 정보 등 어떠한 개인정보도 직접 수집하거나 외부 서버로 전송·저장하지 않으며, 제3자에게 제공하거나 공유하지 않습니다. 본 테스트 버전에는 광고 SDK, 인앱 결제, 소셜 로그인, 외부 분석 도구가 포함되어 있지 않습니다.</p>
+<h2>2. 수집하는 정보와 이용 목적</h2>
+<table>
+<tr><th>항목</th><th>수집 경로</th><th>이용 목적</th></tr>
+<tr><td>계정 식별자: Google 계정 고유 번호(sub)를 SHA-256 으로 변환한 값(원래 번호는 보관하지 않음), 표시 이름(이름 부분)</td><td>Google 로그인(Android Credential Manager, ID 토큰)</td><td>이용자 식별, 게임 진행 데이터·구매 상품 연결, 부정 이용 방지</td></tr>
+<tr><td>게임 진행 데이터: 보석·코인, 카드 조각·등급, 연구소 진행도, 챕터 해금, 최고 기록, 설정, 영구 상품 보유 상태</td><td>앱이 자동 생성(기기 안에 저장)</td><td>게임 서비스 제공</td></tr>
+<tr><td>결제 확인 정보: 상품 ID, 주문 번호, 구매 토큰, 결제 시각</td><td>Google Play 결제(Billing Library 9.1.0)</td><td>구매 상품 지급, 확인·소비 처리, 중복 지급 방지, 구매 복원, 환불·문의 대응, 법정 기록 보관</td></tr>
+<tr><td>광고 ID, 기기·앱 정보, 대략적인 국가 정보, 광고 동의 상태</td><td>Google AdMob(Next-Gen SDK 1.4.0) · UMP(4.0.0)</td><td>이용자가 고른 보상형 광고 제공, 광고 성과 측정, 부정 클릭 방지, 동의 관리</td></tr>
+<tr><td>앱 사용 이벤트(튜토리얼 진행, 라운드 시작·종료, 카드 성장, 광고 시청, 상점 열람·구매 등), 계정 식별자(해시), Firebase 앱 인스턴스 ID</td><td>Firebase Analytics(23.0.0)</td><td>난이도·밸런스 개선, 이탈 지점 분석, 서비스 품질 개선</td></tr>
+</table>
+<p>운영자는 이메일 주소, 실명, 전화번호, 정확한 위치, 연락처, 사진 등은 수집하지 않습니다. 결제 카드 정보는 Google Play 가 직접 처리하며 운영자에게 전달되지 않습니다. Firebase Analytics 는 분석 저장 동의(analytics_storage)만 허용하고 광고 관련 동의(ad_storage · ad_user_data · ad_personalization)는 거부 상태로 보냅니다.</p>
 
-<h2>3. 기기 내 데이터 보관 및 파기</h2>
-<p>앱 실행에 필요한 최소한의 로컬 설정 파일은 이용자의 기기 저장소에만 기록됩니다. 이용자는 언제든지 기기 설정에서 앱 데이터를 삭제하거나 앱을 제거하여 모든 로컬 데이터를 파기할 수 있습니다.</p>
+<h2>3. Google 로그인</h2>
+<p>Android 버전은 게임 시작 시 Google 계정 로그인이 필요합니다. 로그인 시 기기의 Google 계정 선택 창(Android Credential Manager)이 열리며, 앱은 Google 이 발급한 ID 토큰에서 계정 고유 번호(sub)와 이름만 읽습니다. 고유 번호는 기기 안에서 곧바로 SHA-256 해시(앞 24자리)로 바꾸어 「google_」 로 시작하는 식별자로만 쓰고, 원래 번호와 이메일 주소는 저장하지 않습니다. 현재 버전의 게임 진행 데이터는 기기 안에 저장되며 운영자 서버로 전송되지 않습니다.</p>
 
-<h2>4. Google Play 플랫폼</h2>
-<p>앱의 다운로드, 설치 및 업데이트는 Google LLC가 운영하는 Google Play를 통해 이루어지며, Google Play 이용 과정에서 발생하는 정보 처리는 Google의 개인정보처리방침을 따릅니다.</p>
+<h2>4. 광고 (Google AdMob)</h2>
+<p>앱에는 강제 광고가 없습니다. 이용자가 직접 고른 경우에만 보상형 광고를 보여 줍니다(성벽 부활, 준비 턴 보너스, 판 종료 보상 2배, 매일 무료 보석 상자). 광고 동의가 필요한 지역에서는 Google UMP 동의 화면으로 먼저 묻고, 동의가 없으면 비개인화 광고만 요청합니다. 이용자는 기기 설정에서 광고 ID 를 재설정·삭제하거나 맞춤 광고를 거부할 수 있습니다. 「광고 없이 보상 받기 VIP」를 구매하면 보상형 광고를 건너뛰고 보상을 바로 받습니다.</p>
 
-<h2>5. 아동의 개인정보 보호</h2>
-<p>앱은 만 13세 이상 이용자를 대상으로 하며, 어떠한 연령대의 이용자로부터도 개인정보를 수집하지 않습니다.</p>
+<h2>5. 인앱 결제 (Google Play 결제)</h2>
+<p>앱은 광고 없이 보상 받기 VIP, 스타터 팩, 웨이브 패스, 보석 패키지를 Google Play 결제로 판매합니다. 결제와 환불은 Google Play 정책에 따라 처리되며, 운영자는 상품 지급·구매 확인·구매 복원을 위해 결제 확인 정보만 받습니다.</p>
 
-<h2>6. 방침의 변경 및 문의처</h2>
-<p>향후 클라우드 저장, 광고, 인앱 결제 등 네트워크 기능이 추가되어 개인정보 처리 내용이 변경되는 경우, 시행 전 본 페이지 및 앱 내 안내를 통해 변경 사항을 고지합니다.</p>
-<p>개인정보 보호 관련 문의: <a href="mailto:zxzxcv7400@gmail.com">zxzxcv7400@gmail.com</a></p>
+<h2>6. 제3자 처리 및 국외 이전</h2>
+<p>아래 서비스는 Google LLC(미국)가 제공하며, 서비스 제공 과정에서 정보가 미국 등 국외 서버에 저장·처리될 수 있습니다. 이전 시점은 각 기능을 쓸 때(로그인·광고 시청·결제·앱 사용 중)이며, 네트워크로 전송됩니다.</p>
+<table>
+<tr><th>서비스</th><th>처리 항목</th><th>정책</th></tr>
+<tr><td>Google 로그인 (Credential Manager)</td><td>Google 계정 선택, ID 토큰 발급</td><td rowspan="4"><a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a><br><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 보호</a></td></tr>
+<tr><td>Google AdMob · UMP</td><td>광고 ID, 기기·앱 정보, 동의 상태</td></tr>
+<tr><td>Google Play 결제</td><td>결제 확인 정보</td></tr>
+<tr><td>Firebase Analytics</td><td>앱 사용 이벤트, 계정 식별자(해시), 앱 인스턴스 ID</td></tr>
+</table>
+<p>운영자는 위 목적 외에 개인정보를 제3자에게 판매하거나 제공하지 않습니다.</p>
+
+<h2>7. 보관 기간과 파기</h2>
+<ul>
+<li>계정 식별자·분석 식별자: 계정 삭제 요청 후 <strong>7일 유예</strong>가 지나면 영구 파기합니다(유예 중 문의로 철회 가능). 마지막 이용 후 2년간 이용이 없을 때도 파기합니다.</li>
+<li>결제·재화 지급 기록: 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 <strong>5년</strong> 보관 후 파기합니다.</li>
+<li>Firebase Analytics 이벤트: 수집 후 최대 14개월 보관 후 자동 삭제합니다.</li>
+<li>기기 내 데이터: 앱에서 계정을 삭제하면 즉시 초기화되고, 앱을 제거하거나 앱 데이터를 지우면 즉시 삭제됩니다.</li>
+</ul>
+<p>파기는 전자 파일을 복구할 수 없는 방법으로 지웁니다.</p>
+
+<h2>8. 계정 및 데이터 삭제</h2>
+<p>이용자는 언제든지 앱의 <strong>설정 → 계정 삭제</strong> 메뉴 또는 이메일(<a href="mailto:promptrun.studio@gmail.com">promptrun.studio@gmail.com</a>)로 계정과 데이터 삭제를 요청할 수 있습니다. 자세한 절차와 삭제 항목은 <a href="account-deletion-ko.html">계정 및 데이터 삭제 안내</a>를 참고해 주세요.</p>
+
+<h2>9. 이용자의 권리</h2>
+<p>이용자는 개인정보 열람·정정·삭제·처리 정지를 요청할 수 있으며, 운영자는 지체 없이 조치합니다. 요청은 아래 문의처로 보내 주세요.</p>
+
+<h2>10. 아동의 개인정보 보호</h2>
+<p>앱은 만 13세 이상 이용자를 대상으로 합니다. 만 13세 미만 아동의 개인정보가 수집된 사실을 알게 되면 즉시 삭제합니다.</p>
+
+<h2>11. 방침의 변경 및 문의처</h2>
+<p>본 방침이 변경되면 시행 전 본 페이지와 앱 내 안내로 고지합니다.</p>
+<ul>
+<li>운영자: 프롬프트런 (PROMPT RUN)</li>
+<li>개인정보 보호책임자: 배현성</li>
+<li>문의: <a href="mailto:promptrun.studio@gmail.com">promptrun.studio@gmail.com</a></li>
+<li>시행일: 2026-12-08</li>
+</ul>
 </main>
 </body>
 </html>
