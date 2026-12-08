@@ -27,7 +27,7 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px soli
 <ul>
 <li><strong>Delete in the app:</strong> launch the game → Settings → Delete account → Confirm.</li>
 <li><strong>Request by email:</strong> if you removed the app or cannot run it, write to <a href="mailto:promptrun.studio@gmail.com">promptrun.studio@gmail.com</a>.</li>
-<li><strong>Timeline:</strong> personal identifiers are permanently destroyed after a <strong>7-day grace period</strong> (you may withdraw the request by contacting us during the grace period).</li>
+<li><strong>Timeline:</strong> personal identifiers, together with cloud save, mailbox claim records and weekly ranking records, are permanently destroyed after a <strong>7-day grace period</strong> (you may withdraw the request by contacting us during the grace period). Cloud saving stops as soon as you request deletion.</li>
 <li><strong>Retained:</strong> only payment and currency grant records, kept for <strong>5 years</strong> under the Korean Act on Consumer Protection in Electronic Commerce.</li>
 </ul>
 </div>
@@ -37,7 +37,7 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px soli
 <li>Launch "Wall Mage Defense" and sign in with your Google account.</li>
 <li>Open <strong>Settings</strong> from the lobby or pause screen.</li>
 <li>Tap <strong>Delete account</strong>, read the notice and tap <strong>Delete</strong>.</li>
-<li>You are signed out and the game data on the device is reset immediately.</li>
+<li>You are signed out and the game data on the device is reset immediately. The cloud copy is no longer updated and is destroyed after the 7-day grace period.</li>
 </ol>
 
 <h2>2. Request deletion by email</h2>
@@ -54,12 +54,15 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px soli
 <tr><th>Data</th><th>Details</th><th>Handling</th></tr>
 <tr><td>Account identifier</td><td>SHA-256 based identifier of the Google account ID (sub), display name</td><td>Permanently destroyed after the 7-day grace period</td></tr>
 <tr><td>Analytics identifier</td><td>User ID set in Firebase Analytics (the identifier above) and linked events</td><td>Destroyed after the 7-day grace period via a Firebase user-data deletion request</td></tr>
-<tr><td>Game progress</td><td>Gems, coins, card shards and grades, lab progress, chapters, best records, settings, owned permanent items (stored on the device)</td><td>Reset immediately on in-app deletion; deleted immediately when the app is removed</td></tr>
+<tr><td>Game progress</td><td>Gems, coins, enhancement stones, card shards and grades, lab progress, chapters and stars, pass / patrol / dungeon progress, mages and equipment, collection, best records, settings, owned permanent items (stored on the device)</td><td>Reset immediately on in-app deletion; deleted immediately when the app is removed</td></tr>
+<tr><td>Cloud save</td><td>Cloud copy of the game progress above (Android v0.8.0 and later, Cloud Firestore)</td><td>Saving stops on request; permanently destroyed after the 7-day grace period</td></tr>
+<tr><td>Mailbox records</td><td>Claimed mail IDs, personal reward mail sent by the Operator</td><td>Permanently destroyed after the 7-day grace period</td></tr>
+<tr><td>Endless Wall weekly ranking records</td><td>Masked display name, mage used, round reached, kills, record time</td><td>Hidden from the leaderboard and destroyed with the display name after the 7-day grace period</td></tr>
 </table>
 
 <h2>4. Data that is kept and for how long</h2>
 <ul>
-<li><strong>Payment and currency grant records:</strong> receipts, order IDs and currency grant records are kept for <strong>5 years</strong> under the Korean Act on Consumer Protection in Electronic Commerce, then destroyed. Payments themselves are processed by Google Play under Google's policies.</li>
+<li><strong>Payment and currency grant records:</strong> receipts, order IDs (kept on the server only as hashes) and currency grant records are kept for <strong>5 years</strong> under the Korean Act on Consumer Protection in Electronic Commerce, then destroyed. Payments themselves are processed by Google Play under Google's policies.</li>
 <li><strong>Ad records:</strong> information processed by Google AdMob follows Google's policies; you can reset or delete the advertising ID in device settings.</li>
 </ul>
 <p>Retained records are not used for any purpose other than legal obligations.</p>
@@ -68,7 +71,8 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px soli
 <ul>
 <li>Deleted data cannot be recovered, including gems, cards and owned items.</li>
 <li>Signing in again with the same Google account starts a new account. Permanent items (such as Rewards Without Ads VIP) can be restored with "Restore purchases"; consumable currency (gems, etc.) cannot.</li>
-<li>Removing the app alone does not delete the analytics identifier. Please use method 1 or 2 above.</li>
+<li>Removing the app alone does not delete the analytics identifier or the cloud save. Please use method 1 or 2 above.</li>
+<li>Signing in again with the same Google account during the grace period does not resume cloud saving. To withdraw the request, email us before the grace period ends.</li>
 </ul>
 
 <h2>6. Contact</h2>
